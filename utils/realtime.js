@@ -1,9 +1,9 @@
 const crypto = require("crypto");
 const { WebSocket, WebSocketServer } = require("ws");
 
-const { NotificationModel } = require("../models/notificationModel.js");
-const { PostModel } = require("../models/postModel.js");
-const { UserModel } = require("../models/userModel.js");
+const NotificationModel = require("../models/notificationModel.js");
+const PostModel = require("../models/postModel.js");
+const UserModel = require("../models/userModel.js");
 
 const { getUserFromToken } = require("./crypto.js");
 const { isDbConnected } = require("../config/db.js");
