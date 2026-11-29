@@ -1,7 +1,7 @@
 const crypto = require("crypto");
-const { ConversationModel } = require("../models/conversationModel.js");
-const { MessageModel } = require("../models/messageModel.js");
-const { UserModel } = require("../models/userModel.js");
+const ConversationModel = require("../models/conversationModel.js");
+const MessageModel = require("../models/messageModel.js");
+const UserModel = require("../models/userModel.js");
 const { sanitizeSafeUrl } = require("../utils/crypto.js");
 const {
   createNotification,
