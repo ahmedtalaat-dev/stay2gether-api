@@ -2,8 +2,10 @@
   "name": "stay2gether-api",
   "version": "1.0.0",
   "description": "**Stay2Gether API** is the backend service of Stay2Gether, a modern social media platform designed to connect people and encourage social interaction.",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
