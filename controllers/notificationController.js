@@ -1,6 +1,6 @@
-const { NotificationModel } = require("../models/notificationModel.js");
-const { PostModel } = require("../models/postModel.js");
-const { UserModel } = require("../models/userModel.js");
+const NotificationModel = require("../models/notificationModel.js");
+const PostModel = require("../models/postModel.js");
+const UserModel = require("../models/userModel.js");
 
 async function listNotifications(req, res) {
   const rows = await NotificationModel.find({ userId: req.user.id })
