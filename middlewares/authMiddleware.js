@@ -1,4 +1,5 @@
 const { isDbConnected } = require("../config/db");
+const { getUserFromToken } = require("../utils/crypto.js");
 
 function extractBearerToken(req) {
   const header = req.headers.authorization;
