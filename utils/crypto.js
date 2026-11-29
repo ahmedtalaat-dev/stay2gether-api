@@ -1,6 +1,6 @@
 const crypto = require("crypto");
-const { SessionModel } = require("../models/sessionModel.js");
-const { UserModel } = require("../models/userModel.js");
+const SessionModel = require("../models/sessionModel.js");
+const UserModel = require("../models/userModel.js");
 
 function hashPassword(password, existingSalt) {
   const salt = existingSalt || crypto.randomBytes(16).toString("hex");

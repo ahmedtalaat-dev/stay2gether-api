@@ -1,9 +1,9 @@
 const crypto = require("crypto");
-const { ConversationModel } = require("../models/conversationModel.js");
-const { MessageModel } = require("../models/messageModel.js");
-const { NotificationModel } = require("../models/notificationModel.js");
-const { SessionModel } = require("../models/sessionModel.js");
-const { UserModel } = require("../models/userModel.js");
+const ConversationModel = require("../models/conversationModel.js");
+const MessageModel = require("../models/messageModel.js");
+const NotificationModel = require("../models/notificationModel.js");
+const SessionModel = require("../models/sessionModel.js");
+const UserModel = require("../models/userModel.js");
 const {
   createSession,
   hashPassword,

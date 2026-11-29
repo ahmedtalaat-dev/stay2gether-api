@@ -1,5 +1,5 @@
-const { FollowModel } = require("../models/followModel.js");
-const { UserModel } = require("../models/userModel.js");
+const FollowModel = require("../models/followModel.js");
+const UserModel = require("../models/userModel.js");
 const { escapeRegex, sanitizeSafeUrl } = require("../utils/crypto.js");
 const { createNotification } = require("../utils/realtime.js");
 const { buildUserProfile } = require("../utils/serializers.js");

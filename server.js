@@ -26,6 +26,11 @@ app.use(
 
 app.use(express.json({ limit: "2mb" }));
 
+// health api
+app.get("/", (req, res) => {
+  res.send("API is Running");
+});
+
 // API Routes
 app.use("/api/auth", authRoute);
 app.use("/api/users", userRoute);
@@ -49,19 +54,20 @@ const server = http.createServer(app);
 initWebSocketServer(server);
 
 async function startServer() {
-
   const PORT = process.env.PORT || 5000;
 
   await connectDatabase();
 
   server.listen(PORT, "0.0.0.0", () => {
-    console.log(`Stay2Gether API server listening on http://0.0.0.0:${PORT}`);
+    console.log(`Stay2Gether API server listening on port:${PORT}`);
   });
 }
 
-startServer().catch((err) => {
-  console.error("Failed to start server:", err);
-  process.exit(1);
-});
+if (require.main === module) {
+  startServer().catch((err) => {
+    console.error("Failed to start server:", err);
+    process.exit(1);
+  });
+}
 
 module.exports = { app, server };
